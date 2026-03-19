@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33110.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "1.2_Multihreading", "1.2_Multihreading\1.2_Multihreading.csproj", "{BEB2DF9A-D656-4E5F-BF20-EBDFDE338456}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "1.3_Multithreading", "1.3_Multithreading\1.3_Multithreading.csproj", "{B187D283-BA50-47E2-8154-4F77F63D212C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "1.4_Multithreading", "1.4_Multithreading\1.4_Multithreading.csproj", "{42ACB4F4-5678-4151-8679-EB674802EF4F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "1.5_Multithreading", "1.5_Multithreading\1.5_Multithreading.csproj", "{9B315130-4ABD-44A4-9CF5-C85480216089}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "1.6_Multihtreading", "1.6_Multihtreading\1.6_Multihtreading.csproj", "{3A1ED132-E07A-491E-941F-2EA01D7CB849}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "1.7_Multithreading", "1.7_Multithreading\1.7_Multithreading.csproj", "{6F68CA66-2B60-4D40-87FC-DBCA57EECE66}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BEB2DF9A-D656-4E5F-BF20-EBDFDE338456}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEB2DF9A-D656-4E5F-BF20-EBDFDE338456}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEB2DF9A-D656-4E5F-BF20-EBDFDE338456}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEB2DF9A-D656-4E5F-BF20-EBDFDE338456}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B187D283-BA50-47E2-8154-4F77F63D212C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B187D283-BA50-47E2-8154-4F77F63D212C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B187D283-BA50-47E2-8154-4F77F63D212C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B187D283-BA50-47E2-8154-4F77F63D212C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42ACB4F4-5678-4151-8679-EB674802EF4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42ACB4F4-5678-4151-8679-EB674802EF4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42ACB4F4-5678-4151-8679-EB674802EF4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42ACB4F4-5678-4151-8679-EB674802EF4F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B315130-4ABD-44A4-9CF5-C85480216089}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B315130-4ABD-44A4-9CF5-C85480216089}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B315130-4ABD-44A4-9CF5-C85480216089}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B315130-4ABD-44A4-9CF5-C85480216089}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A1ED132-E07A-491E-941F-2EA01D7CB849}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A1ED132-E07A-491E-941F-2EA01D7CB849}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A1ED132-E07A-491E-941F-2EA01D7CB849}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A1ED132-E07A-491E-941F-2EA01D7CB849}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F68CA66-2B60-4D40-87FC-DBCA57EECE66}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F68CA66-2B60-4D40-87FC-DBCA57EECE66}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F68CA66-2B60-4D40-87FC-DBCA57EECE66}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F68CA66-2B60-4D40-87FC-DBCA57EECE66}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B9D8363F-3E6F-44CC-AE9F-45A850C65A48}
+	EndGlobalSection
+EndGlobal
